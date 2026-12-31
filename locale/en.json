@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Kaoyan English vocabulary coach",
+    "description": "A long-running vocabulary plugin for the Kaoyan English II exam: a tiered 5,555-word library, FSRS spaced repetition and due forecasts, daily new-word budgets, a mistake notebook, a progress panel, a placement check, and model tools that persist learning state. Set the exam date, daily minutes and new-word limit on the Kaoyan English page in the left sidebar. Learning data stays in this DSH profile's plugin storage. Vocabulary comes from ECDICT (MIT) with curated exam-first senses for high-frequency words, and is free to use; the plugin is model-agnostic and leaves model choice and billing to DSH provider settings. This version is desktop-only; optional listening and speaking modules are planned."
+  }
+}

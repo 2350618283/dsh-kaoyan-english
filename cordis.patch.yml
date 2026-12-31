@@ -1,0 +1,4 @@
+- insert:
+    - id: kaoyan-english-coach
+      name: dsh-kaoyan-english-coach
+      config: {}

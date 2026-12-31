@@ -1,0 +1,19 @@
+# Dependencies and local build caches
+node_modules/
+.pnpm-store/
+.cache/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and local tooling
+*.log
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

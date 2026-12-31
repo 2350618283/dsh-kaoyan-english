@@ -1,0 +1,54 @@
+{
+  "name": "dsh-kaoyan-english-coach",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "考研英语二词汇教练：分层词库、FSRS 间隔重复、每日学习计划、错题本、进度面板与 AI 教练工具。",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/2350618283/dsh-kaoyan-english.git"
+  },
+  "homepage": "https://github.com/2350618283/dsh-kaoyan-english#readme",
+  "bugs": {
+    "url": "https://github.com/2350618283/dsh-kaoyan-english/issues"
+  },
+  "engines": {
+    "node": ">=22",
+    "dsh": "^0.4.0-rc.2"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./client": "./client.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "index.js",
+    "client.js",
+    "lib/",
+    "data/words.json",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "icon.svg",
+    "scripts/",
+    "README.md",
+    "LICENSE",
+    "THIRD-PARTY-NOTICES.md"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "immediately": true,
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-layout",
+        "@deepseek-ai/dsh-client-ui-sidebar"
+      ]
+    }
+  }
+}
